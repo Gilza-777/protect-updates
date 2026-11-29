@@ -1,7 +1,7 @@
 {
- "version": "0.1.1",
- "url": "https://raw.githubusercontent.com/Gilza-777/protect-updates/main/jarvis-0.1.1-cp312-none-any.whl",
- "sha256": "4b2cf59290099c9aac06b95a41f26316a8835b7554fa0a0b93a1b4a5b8c045ba",
- "notes": "Теперь я обновляюсь сам: скажите «обновись», когда я сообщу о новой версии",
- "sig": "qifAIDtzjxSGEZzUw48KROxoGp2kB/FpdMvr9WmAOAC6Jdc7guCUMfsn25GqkY8Yrw8HLzSPTNDBxBjZSUpGDw=="
+ "version": "0.1.2",
+ "url": "https://raw.githubusercontent.com/Gilza-777/protect-updates/main/jarvis-0.1.2-cp312-none-any.whl",
+ "sha256": "003e2f923ba1e428409d579d324a6e256f3976a05cea3c12610973b3ae68922a",
+ "notes": "Теперь я сам запоминаю, на каком сайте и на какой серии вы смотрите сериал. Скажите «продолжи» и название, и я включу с того же места",
+ "sig": "4g9NlO8JcITMtTvhWUWQM8T93GMWMr/+0XCGxlbADJSHzJlG+jsSPuKJjG9rTgAZKeaNd3VLrGRqNKCg+hcbAQ=="
 }
