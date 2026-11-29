@@ -1,7 +1,7 @@
 {
- "version": "0.1.5",
- "url": "https://raw.githubusercontent.com/Gilza-777/protect-updates/main/jarvis-0.1.5-cp312-none-any.whl",
- "sha256": "76159dc475ea39871973a4d6dab027a69efe9c7f930cf153390228ef08a1345e",
- "notes": "Больше не вылетаю, если перебить меня на полуслове. Делаю сайты по красивому шаблону и не повторяю одни и те же фразы",
- "sig": "rftE1p1x09WW562+X3H9AdWpwO8xBqyl+sLBUDZcBBvwJ7nhG5PNq09nuGc6Xftaso6gpCvjwcZ78hi3xmROCg=="
+ "version": "0.1.6",
+ "url": "https://raw.githubusercontent.com/Gilza-777/protect-updates/main/jarvis-0.1.6-cp312-none-any.whl",
+ "sha256": "87df4b8b57b63b952cdbcd315bef4d6ebcf59a2a56c1e73cb0010d295e058d29",
+ "notes": "Могу поглядывать в открытый чат и поддерживать разговор, как друг рядом. Скажите «можешь читать мою переписку», и я включу",
+ "sig": "DKC01cTQ7Ly3wPDfgPMJzFTWBT0Uy2HWdKGfWMFKXLKY81kLGcCCzu7KsGu/SALC89eqiDEAtAQvagz2oHUIAg=="
 }
