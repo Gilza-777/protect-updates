@@ -1,7 +1,7 @@
 {
- "version": "0.1.2",
- "url": "https://raw.githubusercontent.com/Gilza-777/protect-updates/main/jarvis-0.1.2-cp312-none-any.whl",
- "sha256": "003e2f923ba1e428409d579d324a6e256f3976a05cea3c12610973b3ae68922a",
- "notes": "Теперь я сам запоминаю, на каком сайте и на какой серии вы смотрите сериал. Скажите «продолжи» и название, и я включу с того же места",
- "sig": "4g9NlO8JcITMtTvhWUWQM8T93GMWMr/+0XCGxlbADJSHzJlG+jsSPuKJjG9rTgAZKeaNd3VLrGRqNKCg+hcbAQ=="
+ "version": "0.1.3",
+ "url": "https://raw.githubusercontent.com/Gilza-777/protect-updates/main/jarvis-0.1.3-cp312-none-any.whl",
+ "sha256": "b2bc7e85eb0559266e14dea7587eeaec290f452b32572427c061a4008ae76fad",
+ "notes": "Больше не вылетаю, когда ставлю видео на паузу. Научился скидывать в Telegram гифки, картинки и стикеры, а пока работаю, показываю в окне, чем занят",
+ "sig": "V+C83lMZgUicaYXh7FRTZY0dP5iCoq2yzUrb6U+PuJlPt+jk6awhQBXcilP9i8X6b5hrtdBwq0TpIq3UEIJnAw=="
 }
