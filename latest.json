@@ -1,7 +1,7 @@
 {
- "version": "0.1.4",
- "url": "https://raw.githubusercontent.com/Gilza-777/protect-updates/main/jarvis-0.1.4-cp312-none-any.whl",
- "sha256": "a2b83d08e38088a4dd29ab0b1cd88ec2518d7d48375a36bddaf99bd7f7c11337",
- "notes": "Переключаю серии, даже когда видео на весь экран, и лучше нахожу вкладку с плеером",
- "sig": "LOTB5Ou/XhH8S8IGZBqgLT+zLzQj6wATadFptLLmoMiLWL3b0+EZyv9zfAYFY/PtPlhSdXgmEt51GOeIE4bWBA=="
+ "version": "0.1.5",
+ "url": "https://raw.githubusercontent.com/Gilza-777/protect-updates/main/jarvis-0.1.5-cp312-none-any.whl",
+ "sha256": "76159dc475ea39871973a4d6dab027a69efe9c7f930cf153390228ef08a1345e",
+ "notes": "Больше не вылетаю, если перебить меня на полуслове. Делаю сайты по красивому шаблону и не повторяю одни и те же фразы",
+ "sig": "rftE1p1x09WW562+X3H9AdWpwO8xBqyl+sLBUDZcBBvwJ7nhG5PNq09nuGc6Xftaso6gpCvjwcZ78hi3xmROCg=="
 }
