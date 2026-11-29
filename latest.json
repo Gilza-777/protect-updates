@@ -1,7 +1,7 @@
 {
- "version": "0.1.3",
- "url": "https://raw.githubusercontent.com/Gilza-777/protect-updates/main/jarvis-0.1.3-cp312-none-any.whl",
- "sha256": "b2bc7e85eb0559266e14dea7587eeaec290f452b32572427c061a4008ae76fad",
- "notes": "Больше не вылетаю, когда ставлю видео на паузу. Научился скидывать в Telegram гифки, картинки и стикеры, а пока работаю, показываю в окне, чем занят",
- "sig": "V+C83lMZgUicaYXh7FRTZY0dP5iCoq2yzUrb6U+PuJlPt+jk6awhQBXcilP9i8X6b5hrtdBwq0TpIq3UEIJnAw=="
+ "version": "0.1.4",
+ "url": "https://raw.githubusercontent.com/Gilza-777/protect-updates/main/jarvis-0.1.4-cp312-none-any.whl",
+ "sha256": "a2b83d08e38088a4dd29ab0b1cd88ec2518d7d48375a36bddaf99bd7f7c11337",
+ "notes": "Переключаю серии, даже когда видео на весь экран, и лучше нахожу вкладку с плеером",
+ "sig": "LOTB5Ou/XhH8S8IGZBqgLT+zLzQj6wATadFptLLmoMiLWL3b0+EZyv9zfAYFY/PtPlhSdXgmEt51GOeIE4bWBA=="
 }
