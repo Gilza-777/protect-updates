@@ -1,7 +1,7 @@
 {
- "version": "0.1.6",
- "url": "https://raw.githubusercontent.com/Gilza-777/protect-updates/main/jarvis-0.1.6-cp312-none-any.whl",
- "sha256": "87df4b8b57b63b952cdbcd315bef4d6ebcf59a2a56c1e73cb0010d295e058d29",
- "notes": "Могу поглядывать в открытый чат и поддерживать разговор, как друг рядом. Скажите «можешь читать мою переписку», и я включу",
- "sig": "DKC01cTQ7Ly3wPDfgPMJzFTWBT0Uy2HWdKGfWMFKXLKY81kLGcCCzu7KsGu/SALC89eqiDEAtAQvagz2oHUIAg=="
+ "version": "0.1.7",
+ "url": "https://raw.githubusercontent.com/Gilza-777/protect-updates/main/jarvis-0.1.7-cp312-none-any.whl",
+ "sha256": "8576461a830afbacae8a59c5d378288afbad31a413278d7a2edc64392b90ef20",
+ "notes": "Умею Steam и Discord: скажите «зайди в библиотеку стима», «запусти кс» или «открой сервер в дискорде». А «выйди из игры» закрывает игру",
+ "sig": "HU2e1Y0P+e+iPWMpNU/aqJhVpb/YFs2tGAvFqigKWKwt4BxV9RuJ8q88uQbSDytnGLYzaSs/PTBpGp3yV0khDA=="
 }
