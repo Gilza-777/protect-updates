@@ -1,7 +1,7 @@
 {
- "version": "0.1.7",
- "url": "https://raw.githubusercontent.com/Gilza-777/protect-updates/main/jarvis-0.1.7-cp312-none-any.whl",
- "sha256": "8576461a830afbacae8a59c5d378288afbad31a413278d7a2edc64392b90ef20",
- "notes": "Умею Steam и Discord: скажите «зайди в библиотеку стима», «запусти кс» или «открой сервер в дискорде». А «выйди из игры» закрывает игру",
- "sig": "HU2e1Y0P+e+iPWMpNU/aqJhVpb/YFs2tGAvFqigKWKwt4BxV9RuJ8q88uQbSDytnGLYzaSs/PTBpGp3yV0khDA=="
+ "version": "0.1.8",
+ "url": "https://raw.githubusercontent.com/Gilza-777/protect-updates/main/jarvis-0.1.8-cp312-none-any.whl",
+ "sha256": "7b8b24c6cb5f97caa6d8eabc6bd1f559a1e466fe07e2a27c783b3d3ca4634590",
+ "notes": "Открываю SoundCloud и другие сайты с первого слова, не думаю бесконечно и не читаю вслух технические ошибки",
+ "sig": "5oY3U2TuRQlcnINzT+Q2iRT2zSnVIutTCzpT6H4Y4nulSWayulkFjy84zk0huiyakt2Dr6nShKDvTzRgcGzuBw=="
 }
