@@ -1,7 +1,7 @@
 {
- "version": "0.1.8",
- "url": "https://raw.githubusercontent.com/Gilza-777/protect-updates/main/jarvis-0.1.8-cp312-none-any.whl",
- "sha256": "7b8b24c6cb5f97caa6d8eabc6bd1f559a1e466fe07e2a27c783b3d3ca4634590",
- "notes": "Открываю SoundCloud и другие сайты с первого слова, не думаю бесконечно и не читаю вслух технические ошибки",
- "sig": "5oY3U2TuRQlcnINzT+Q2iRT2zSnVIutTCzpT6H4Y4nulSWayulkFjy84zk0huiyakt2Dr6nShKDvTzRgcGzuBw=="
+ "version": "0.1.9",
+ "url": "https://raw.githubusercontent.com/Gilza-777/protect-updates/main/jarvis-0.1.9-cp312-none-any.whl",
+ "sha256": "09eae02b5379bf77d507381e7bcac9d61228e3d846f724c7d5ae128316cc1539",
+ "notes": "Научился удалять программы: скажите «удали программу» и название — запущу её деинсталлятор. И не показываю в чате шумовые фразы, пока жду ответа «да» или «нет».",
+ "sig": "ecsh9q7UWra4xhY4wvTjplfG8oAsgoR2gecsk/FoI0R+Rht2ycPqBAxWKkw5lPIN5ai5CFRpWcYNhXhpYFQWDw=="
 }
